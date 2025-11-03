@@ -1,0 +1,11 @@
+@media (max-width:800px){
+  .hero h1{font-size:22px}
+  .swatch{width:72px;height:72px}
+  .animal-card{width:140px;height:140px;font-size:56px}
+  .spawned{width:120px;height:120px}
+  .brand{font-size:16px}
+}
+@media (max-width:420px){
+  .main-nav{display:none}
+  .panel{margin:12px;padding:14px;border-radius:12px}
+}

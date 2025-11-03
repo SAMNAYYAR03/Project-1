@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Learning Playground — Sam Nayyar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <div id="splash" class="splash">
+    <div class="splash-inner">
+      <div class="splash-title">Welcome to Sam Nayyar's Learning Playground!</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand">Learning Playground</div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button data-target="colors">Colors</button>
+      <button data-target="numbers">Numbers</button>
+      <button data-target="animals">Animals</button>
+      <button data-target="shapes">Shapes</button>
+      <button data-target="transport">Transport</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1>Learning Playground</h1>
+      <p>Get ready to learn!</p>
+      <div class="hero-controls">
+        <button id="startColors" class="cta">Start Colors</button>
+        <button id="startNumbers" class="cta">Start Numbers</button>
+      </div>
+    </section>
+
+    <section id="colors" class="panel">
+      <h2>Colors — Mix & Learn</h2>
+      <p>Pick two colors to mix — see the named result and hear it.</p>
+      <div class="swatches" id="colorSwatches" aria-live="polite"></div>
+      <div class="mix-controls">
+        <select id="mixA" aria-label="First color"></select>
+        <select id="mixB" aria-label="Second color"></select>
+        <button id="mixBtn">Mix Colors</button>
+        <button id="clearMix">Clear</button>
+      </div>
+      <div id="mixResult" class="mix-result" aria-hidden="true"></div>
+    </section>
+
+    <section id="numbers" class="panel">
+      <h2>Numbers — Counting Quiz</h2>
+      <p>How many apples do you see? Type the number and check.</p>
+      <div class="quiz-area" id="quizArea"></div>
+      <div class="quiz-controls">
+        <input id="guessInput" type="number" min="0" placeholder="Your guess" aria-label="Your guess">
+        <button id="checkGuess">Check</button>
+        <button id="nextQuiz">New</button>
+      </div>
+      <div id="quizMessage" class="message" aria-live="polite"></div>
+    </section>
+
+    <section id="animals" class="panel">
+      <h2>Animals — Carousel + Sounds</h2>
+      <p>Use arrows to browse, tap Speak to hear the animal.</p>
+      <div class="carousel">
+        <button id="prevAnimal" class="arrow">◀</button>
+        <div id="animalCard" class="animal-card" role="img" aria-label="animal display">🐶</div>
+        <button id="nextAnimal" class="arrow">▶</button>
+      </div>
+      <div class="animal-actions">
+        <button id="animalSpeak">Speak</button>
+        <button id="animalInfo">Info</button>
+      </div>
+    </section>
+
+    <section id="shapes" class="panel">
+      <h2>Shapes — Create Shapes</h2>
+      <p>Click a shape button to create a large shape in the playground below.</p>
+      <div class="shape-buttons">
+        <button class="shape-btn" data-shape="circle">Circle</button>
+        <button class="shape-btn" data-shape="square">Square</button>
+        <button class="shape-btn" data-shape="triangle">Triangle</button>
+        <button class="shape-btn" data-shape="star">Star</button>
+      </div>
+      <div id="playground" class="playground" aria-live="polite"></div>
+    </section>
+
+    <section id="transport" class="panel">
+      <h2>Transport — Matching Game</h2>
+      <p>Drag the vehicle name onto the matching picture.</p>
+      <div class="transport-grid" id="transportGrid"></div>
+      <div class="transport-pool" id="transportPool"></div>
+      <button id="resetMatch">Reset</button>
+      <div id="matchMessage" class="message" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Created by Sam Nayyar</small>
+    <button id="toTop" title="Go to top">↑</button>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
